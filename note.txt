@@ -1,0 +1,7 @@
+Вернуть назад измененные файлы которые еще не в Stage
+Git Graph:
+    ... -> Changes -> Discard All Changes
+Terminal:
+    git checkout -- index.html
+Типа Ctrl+Z
+------------------------------------------------------
