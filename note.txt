@@ -1,7 +1,10 @@
-Вернуть назад измененные файлы которые еще не в Stage
+Вернуть назад измененные файлы которые еще не в Stage а в Редактировании
 Git Graph:
     ... -> Changes -> Discard All Changes
 Terminal:
     git checkout -- index.html
 Типа Ctrl+Z
 ------------------------------------------------------
+Вернуть назад в Редактирование из Stage
+Git Graph:
+    ... -> Changes -> Unstage All Changes
