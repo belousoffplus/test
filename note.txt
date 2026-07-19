@@ -8,6 +8,8 @@ Terminal:
 Вернуть назад в Редактирование из Stage
 Git Graph:
     ... -> Changes -> Unstage All Changes
+Терминал:
+    git reset .
 ------------------------------------------------------
 Жесткое удаление комита:
     git reset --hard HEAD^
